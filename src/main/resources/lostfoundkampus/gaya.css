@@ -1,0 +1,128 @@
+/* Tampilan aplikasi Lost & Found Kampus */
+
+.root {
+    -fx-font-size: 13px;
+    -fx-background-color: #f3f4f6;
+}
+
+/* ===== Menu samping ===== */
+.menu {
+    -fx-background-color: #1e293b;
+    -fx-padding: 20 0 20 0;
+    -fx-spacing: 2;
+}
+.menu-judul {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 18 14 18;
+}
+.menu-kelompok {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 14 18 4 18;
+}
+.menu-tombol {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-text-fill: #e2e8f0;
+    -fx-alignment: center-left;
+    -fx-padding: 9 18 9 18;
+    -fx-cursor: hand;
+}
+.menu-tombol:hover {
+    -fx-background-color: #334155;
+}
+.menu-tombol.aktif {
+    -fx-background-color: #0f766e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ===== Isi halaman ===== */
+.halaman {
+    -fx-padding: 22 24 22 24;
+    -fx-spacing: 4;
+}
+.judul-halaman {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+.keterangan-halaman {
+    -fx-text-fill: #64748b;
+    -fx-padding: 0 0 12 0;
+}
+.subjudul {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+/* ===== Kartu ===== */
+.kartu {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-padding: 16;
+}
+.kartu-angka {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f766e;
+}
+.kartu-label {
+    -fx-text-fill: #475569;
+}
+
+/* ===== Tombol & detail ===== */
+.tombol-utama {
+    -fx-background-color: #0f766e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+}
+.tombol-utama:hover {
+    -fx-background-color: #115e59;
+}
+.detail {
+    -fx-font-family: monospace;
+}
+
+/* ===== Baris tabel yang dipilih =====
+   Bawaan JavaFX: baris terpilih jadi abu-abu pucat begitu tabel lain diklik,
+   sehingga di halaman Pencocokan pilihan di tabel pertama seolah hilang.
+   Di sini warnanya dibuat sama tegasnya, fokus atau tidak. */
+.table-view {
+    -fx-selection-bar: #0f766e;
+    -fx-selection-bar-non-focused: #0f766e;
+}
+.table-row-cell:filled:hover {
+    -fx-background-color: #ccfbf1;
+}
+.table-row-cell:filled:selected,
+.table-row-cell:filled:selected:hover {
+    -fx-background-color: #0f766e;
+}
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ===== Ringkasan pilihan (halaman Pencocokan) ===== */
+.pilihan {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 8 12 8 12;
+}
+.pilihan-kosong {
+    -fx-text-fill: #94a3b8;
+}
+.pilihan-terisi {
+    -fx-text-fill: #0f766e;
+    -fx-font-weight: bold;
+}
