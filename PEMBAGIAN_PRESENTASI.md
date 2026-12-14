@@ -13,7 +13,6 @@ Penjelasan kode yang lebih lengkap ada di [DOKUMENTASI.md](DOKUMENTASI.md).
 
 | | Anggota 1 | Anggota 2 | Anggota 3 |
 |---|---|---|---|
-| **Nama** | _isi_ | _isi_ | _isi_ |
 | **Halaman** | 1. Beranda<br>2. Daftar Laporan | 3. Lapor Barang Hilang<br>4. Lapor Barang Temuan | 5. Pencocokan<br>6. Serah Terima |
 | **File halaman** | `HalamanBeranda`<br>`HalamanDaftarLaporan` | `HalamanFormLaporan`<br>`HalamanLaporHilang`<br>`HalamanLaporTemuan` | `HalamanPencocokan`<br>`HalamanSerahTerima` |
 | **File pendukung** | `Main`<br>`Launcher`<br>`JendelaUtama`<br>`DaftarBarang`<br>`DataContoh` | `Barang`<br>`BarangHilang`<br>`BarangTemuan`<br>`Halaman` | `ProsesLaporan`<br>`LaporanException`<br>`Pesan`<br>`gaya.css` |
@@ -407,7 +406,6 @@ mengurus tampilan: membaca isian, memanggil model, menampilkan hasil.
 
 ## Checklist sebelum presentasi
 
-- [ ] Isi nama anggota di tabel paling atas file ini dan di `README.md`
 - [ ] Setiap anggota sudah membaca kode file-nya sendiri dari atas sampai bawah
 - [ ] Latihan demo sekali penuh dengan urutan di atas, lalu cocokkan angka akhir di Beranda
 - [ ] Setiap anggota bisa menjawab bagian "Wajib dikuasai semua anggota" tanpa melihat catatan

@@ -5,12 +5,6 @@ mencocokkan keduanya, lalu mencatat serah terima barang ke pemiliknya.
 
 Tugas UAS Pemrograman Berorientasi Objek. Kelompok 3 orang, 6 halaman.
 
-| Anggota | Nama / NPM | Halaman |
-|---|---|---|
-| Anggota 1 | _isi_ | Beranda, Daftar Laporan |
-| Anggota 2 | _isi_ | Lapor Barang Hilang, Lapor Barang Temuan |
-| Anggota 3 | _isi_ | Pencocokan, Serah Terima |
-
 ## Menjalankan
 
 Butuh JDK 24 atau lebih baru. Maven sudah ada di NetBeans, dan JavaFX diunduh otomatis.
